@@ -1,0 +1,5 @@
+SALES REPORT
+------------
+Pen: RM15.00
+Notebook: RM32.00
+TOTAL: RM47.00
